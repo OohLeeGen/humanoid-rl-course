@@ -1,0 +1,13 @@
+[package]
+version = "0.1.0"
+category = "isaaclab"
+title = "SuperMimic"
+description = "Tienkung motion tracking with root position feedback in Isaac Lab"
+keywords = ["isaaclab", "supermimic", "motion tracking"]
+
+[dependencies]
+"isaaclab" = {}
+"isaaclab_tasks" = {}
+
+[[python.module]]
+name = "supermimic"
